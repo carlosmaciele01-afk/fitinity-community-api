@@ -1,0 +1,24 @@
+$kind: http-request
+name: http://localhost:3000/api/posts
+description: ""
+url: http://localhost:3000/api/posts
+method: POST
+body:
+  type: formdata
+  content:
+    - type: text
+      key: content
+      value: Minha publicação com imagem
+      description: ""
+      disabled: false
+    - type: file
+      key: image
+      src:
+        - /C:/Users/fauzy/Desktop/download.png
+      description: ""
+      disabled: false
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0pif}}"
+order: 14000

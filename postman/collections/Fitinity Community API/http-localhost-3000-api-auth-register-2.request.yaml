@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:3000/api/auth/register
+description: ""
+url: http://localhost:3000/api/auth/register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Segundo Usuario\",\r
+
+    \  \"email\": \"segundo@fitinity.com\",\r
+
+    \  \"password\": \"Segundo123456\"\r
+
+    }"
+order: 21000

@@ -1,0 +1,10 @@
+$kind: http-request
+name: http://localhost:3000/api/posts
+description: ""
+url: http://localhost:3000/api/posts
+method: GET
+auth:
+  type: bearer
+  credentials:
+    token: tokenerrado
+order: 20000

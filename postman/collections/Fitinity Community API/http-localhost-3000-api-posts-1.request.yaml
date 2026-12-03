@@ -1,0 +1,17 @@
+$kind: http-request
+name: http://localhost:3000/api/posts
+description: ""
+url: http://localhost:3000/api/posts
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"content\": \"primeira publicação na Fitinity Community\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0pif}}"
+order: 2000

@@ -1,0 +1,16 @@
+const router = require('express').Router();
+const controller = require('../controllers/post.controller');
+const comments = require('../controllers/comment.controller');
+const upload = require('../middlewares/upload.middleware');
+router.post('/', upload.single('image'), controller.createPost);
+router.get('/', controller.listPosts);
+router.get('/:id', controller.getPost);
+router.patch('/:id', upload.single('image'), controller.updatePost);
+router.delete('/:id', controller.deletePost);
+router.post('/:id/likes', controller.likePost);
+router.delete('/:id/likes', controller.unlikePost);
+router.post('/:id/comments', comments.createComment);
+router.get('/:id/comments', comments.listComments);
+router.patch('/:id/comments/:commentId', comments.updateComment);
+router.delete('/:id/comments/:commentId', comments.deleteComment);
+module.exports = router;
